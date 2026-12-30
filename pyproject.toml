@@ -4,7 +4,7 @@ dynamic = ["version"]
 description = "A Pulser-compatible package to connect to Azure Pasqal Cloud Services"
 readme = "README.md"
 authors = [{ name = "Alexandre Papin", email = "alexandre.papin@pasqal.com" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "azure-quantum>=3.9.1",
     "pasqal-cloud>=0.23.0",
