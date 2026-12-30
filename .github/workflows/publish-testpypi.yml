@@ -41,4 +41,3 @@ jobs:
         run: uv publish --check-url https://test.pypi.org/simple/
         env:
           UV_PUBLISH_URL: https://test.pypi.org/legacy/
-          UV_PUBLISH_NO_ATTESTATIONS: false
